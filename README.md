@@ -2,52 +2,46 @@
 
 > The Google for food. Open-source menu intelligence.
 
-Openfeast turns any restaurant menu into rich, structured, AI-ready data. Give it a URL, a PDF, a photograph, or an aggregator link and you get back the dishes, prices, sections, allergens, dietary tags, and visual recipes in one canonical JSON format.
+Openfeast turns any restaurant menu into structured data you can actually use. Hand it a URL, a PDF, a photo, or an aggregator link, and it gives back one JSON document with the dishes, prices, sections, allergens, dietary tags, and visual recipes.
 
-It's the open layer that lets developers build food software without rebuilding menu parsing from scratch.
+It's the open layer for developers building food software, so nobody has to rebuild menu parsing from scratch again.
 
 ## Why this exists
 
-Every food app needs structured menu data. Review sites, delivery platforms, reservation systems, AI assistants. Today that data is scattered across PDFs, JavaScript-rendered websites, and a dozen incompatible aggregator schemas. Building a parser is a multi-month job that every team ends up repeating.
+Every food app needs structured menu data, and today that data lives in PDFs, JavaScript-rendered sites, and aggregator schemas that don't talk to each other. Writing a parser for all of it is a multi-month job that every team keeps repeating in isolation.
 
-Openfeast is the parser everyone shares. The output schema is the standard everyone interops with. The image vocabulary, dietary tagging, and visual generation prompts are public so the entire industry can improve them together.
+Openfeast is the parser people share. The canonical schema, the dietary tagging, and the visual generation prompts are public so the food software industry can improve them together instead of duplicating the work.
 
-Long term, we want restaurants to expose their menus through Openfeast and use it to manage them, foodies to consult it before every meal, and engineers to contribute the expertise that makes both possible.
+Long term, we want restaurants to expose their menus through Openfeast and use it to manage them, foodies to consult it before deciding where to eat, and engineers to contribute the cuisine and image expertise that makes both possible.
 
 ## Status
 
-Pre-alpha. Code extraction from the production app is in progress. Watch this repo to be notified when the first packages land.
+Pre-alpha. The code is being lifted from the production app into clean, documented packages. Watch the repo for the first release.
 
 ## What's coming
 
 | Package | Status | What it does |
 |---|---|---|
-| `@openfeast/parser` | Extracting | URL / PDF / photo → canonical menu JSON |
-| `@openfeast/dietary` | Extracting | Allergen detection + dietary tagging |
+| `@openfeast/parser` | Extracting | URL, PDF, or photo to canonical menu JSON |
+| `@openfeast/dietary` | Extracting | Allergen detection and dietary tagging |
 | `@openfeast/visual` | Extracting | Canonical visual recipes for AI dish image generation |
-| `@openfeast/schema` | Planned | TypeScript types + JSON Schema for the canonical menu format |
+| `@openfeast/schema` | Planned | TypeScript types and JSON Schema for the canonical menu format |
 | `@openfeast/cli` | Planned | `openfeast parse https://restaurant.com/menu` |
 
 ## Contributing
 
-We need help from people who know:
+The two areas that need help most are cuisine coverage (most of the current canonical vocabulary is Italian, American, and Japanese) and image quality (the visual recipes that drive AI dish previews still misfire on plenty of dishes). If you know food, you can move the needle here without writing much code.
 
-- **Food and cuisine**, improving the visual recipes for dishes the AI doesn't render well yet
-- **Image generation**, better prompts, better model choices, better validation
-- **Menu parsing**, handling the edge cases (multi-language menus, tasting menus, dim sum, sushi rolls)
-- **Dietary expertise**, improving the allergen detection and dietary tagging accuracy
-- **Documentation**, examples, tutorials, integration guides
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for how to get started. New contributors welcome.
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for the workflow. First-time contributors welcome.
 
 ## Vision
 
-Menus are the entry point to every meal. Today they're locked behind PDFs and bad HTML. We want them to be as queryable, as searchable, and as useful as the web itself. The Google for food.
+Menus are the entry point to every meal, and right now they're locked behind PDFs and bad HTML. We want them to be as queryable, as searchable, and as useful as the web itself.
 
 ## License
 
-MIT. See [LICENSE](./LICENSE). Use it for anything you want, including commercial products.
+MIT. See [LICENSE](./LICENSE). Use it for anything, including commercial products.
 
-## Maintained by
+## Maintainer
 
 Florentin Niyongere. Part of [FY Network](https://fynetwork.com).
