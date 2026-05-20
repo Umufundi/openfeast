@@ -14,7 +14,7 @@ Behaviors that make the project welcoming:
 - Respecting different viewpoints and experiences
 - Accepting constructive feedback gracefully
 - Focusing on what is best for the community
-- Showing patience with newcomers — everyone was once new
+- Showing patience with newcomers, everyone was once new
 - Crediting prior work and contributors generously
 
 ## What we don't tolerate

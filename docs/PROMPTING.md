@@ -2,7 +2,7 @@
 
 How we write LLM prompts in Openfeast. These rules apply to every prompt template in the codebase, every example in the documentation, and every integration we recommend to people building on top of Openfeast.
 
-The product domain is restaurants — real businesses with real customers, real money, real allergens, and real liability. Prompts here are operational tools, not playgrounds.
+The product domain is restaurants, real businesses with real customers, real money, real allergens, and real liability. Prompts here are operational tools, not playgrounds.
 
 If you are contributing prompts or templates to Openfeast, read this first.
 
@@ -55,7 +55,7 @@ Free-form text from an LLM is hard to act on safely. Demand structured JSON with
 }
 ```
 
-Validate the JSON before doing anything with it. If validation fails, escalate to a human or retry once with stricter instructions — do not improvise.
+Validate the JSON before doing anything with it. If validation fails, escalate to a human or retry once with stricter instructions, do not improvise.
 
 ## 4. Add safe fallback behavior
 
@@ -79,7 +79,7 @@ Human approval is mandatory for messages involving:
 - Intoxicated customers
 - Employee issues
 
-The AI can draft the response. A human must approve and send it. Build this into the workflow — do not rely on the model to "know" when to stop.
+The AI can draft the response. A human must approve and send it. Build this into the workflow, do not rely on the model to "know" when to stop.
 
 ## 6. Keep business facts in a trusted database
 
@@ -92,15 +92,15 @@ The model must never invent:
 - Item availability
 - Wait times
 
-These come from a database — the restaurant's source of truth. The model retrieves and uses them; it does not generate them. If the fact isn't in the database, the model says so and escalates.
+These come from a database, the restaurant's source of truth. The model retrieves and uses them; it does not generate them. If the fact isn't in the database, the model says so and escalates.
 
 ## 7. Pre-moderate and post-moderate
 
 Inspect every interaction at both ends:
 
-- **Incoming** — Is this message safe to process? Profanity, threats, spam?
-- **Model output** — Did the model say something we cannot send? Hallucinated price, made-up policy, off-brand tone?
-- **Tool calls and actions** — Is this action permitted? Reasonable amount, reasonable recipient, reasonable timing?
+- **Incoming**, Is this message safe to process? Profanity, threats, spam?
+- **Model output**, Did the model say something we cannot send? Hallucinated price, made-up policy, off-brand tone?
+- **Tool calls and actions**, Is this action permitted? Reasonable amount, reasonable recipient, reasonable timing?
 
 Catch bad output before it reaches a customer. Do not rely on the model alone.
 

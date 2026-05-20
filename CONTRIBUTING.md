@@ -1,6 +1,6 @@
 # Contributing to Openfeast
 
-First — thank you. Openfeast is meant to be the food layer for the open internet, and that only works if people from outside this codebase show up and improve it.
+First, thank you. Openfeast is meant to be the food layer for the open internet, and that only works if people from outside this codebase show up and improve it.
 
 This guide is for someone who has never contributed to an open-source project before. If you have, skip to the "Workflow" section.
 
@@ -18,7 +18,7 @@ If you find a menu we parse badly:
 
 ### 2. Improve the visual recipes
 
-Openfeast can generate AI preview images for dishes. The quality depends on the canonical visual recipes — short structured descriptions of what each dish should look like.
+Openfeast can generate AI preview images for dishes. The quality depends on the canonical visual recipes, short structured descriptions of what each dish should look like.
 
 If you know food well and our render of a dish looks wrong, you can:
 - Write a better recipe (we use a five-axis template: vessel, liquid, ice, garnish, light)
@@ -40,21 +40,21 @@ Add a benchmark URL, then improve parsing until it works.
 
 ## Workflow
 
-1. **Fork the repo** — there's a "Fork" button in the top-right on GitHub. This makes a copy of Openfeast in your own account.
+1. **Fork the repo**, there's a "Fork" button in the top-right on GitHub. This makes a copy of Openfeast in your own account.
 
-2. **Clone your fork to your computer** — `git clone https://github.com/YOUR-USERNAME/openfeast.git`
+2. **Clone your fork to your computer**, `git clone https://github.com/YOUR-USERNAME/openfeast.git`
 
-3. **Create a branch for your change** — `git checkout -b describe-what-youre-doing`. Branch names should be short and clear. Examples: `fix-pdf-tables`, `add-french-cuisine`, `better-tiramisu-recipe`.
+3. **Create a branch for your change**, `git checkout -b describe-what-youre-doing`. Branch names should be short and clear. Examples: `fix-pdf-tables`, `add-french-cuisine`, `better-tiramisu-recipe`.
 
 4. **Make your change.** Save the files. Test it locally if you can.
 
-5. **Commit it** — `git add .` then `git commit -m "Short description of what changed"`. Commit messages should explain the WHY, not just the WHAT.
+5. **Commit it**, `git add .` then `git commit -m "Short description of what changed"`. Commit messages should explain the WHY, not just the WHAT.
 
-6. **Push to your fork** — `git push origin describe-what-youre-doing`
+6. **Push to your fork**, `git push origin describe-what-youre-doing`
 
-7. **Open a Pull Request on GitHub** — go to the Openfeast repo, click "Pull requests," then "New pull request." GitHub will show you a comparison between your branch and ours. Add a description of what you changed and why, then submit.
+7. **Open a Pull Request on GitHub**, go to the Openfeast repo, click "Pull requests," then "New pull request." GitHub will show you a comparison between your branch and ours. Add a description of what you changed and why, then submit.
 
-8. **Wait for review.** A maintainer will look at your change, possibly ask for adjustments, then merge it. The whole process can take a few days. Don't be discouraged if there's back-and-forth — that's how it works.
+8. **Wait for review.** A maintainer will look at your change, possibly ask for adjustments, then merge it. The whole process can take a few days. Don't be discouraged if there's back-and-forth, that's how it works.
 
 ## What makes a good pull request
 
