@@ -1,0 +1,58 @@
+name: Openfeast
+options:
+  bundleIdPrefix: com.openfeast
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    GENERATE_INFOPLIST_FILE: NO
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_PREVIEWS: YES
+    SUPPORTS_MACCATALYST: NO
+targets:
+  Openfeast:
+    type: application
+    platform: iOS
+    sources:
+      - path: Openfeast
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.openfeast.ios
+        INFOPLIST_FILE: Openfeast/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Openfeast/Openfeast.entitlements
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: OpenfeastShare
+        embed: true
+  OpenfeastShare:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: OpenfeastShare
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.openfeast.ios.OpenfeastShare
+        INFOPLIST_FILE: OpenfeastShare/Info.plist
+        CODE_SIGN_ENTITLEMENTS: OpenfeastShare/OpenfeastShare.entitlements
+        SKIP_INSTALL: YES
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+schemes:
+  Openfeast:
+    build:
+      targets:
+        Openfeast: all
+    run:
+      config: Debug
+    archive:
+      config: Release
